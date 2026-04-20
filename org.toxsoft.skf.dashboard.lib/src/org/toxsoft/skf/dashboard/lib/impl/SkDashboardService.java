@@ -135,7 +135,7 @@ public class SkDashboardService
           l.onDashboardCfgChanged( coreApi(), aOp, aConfigId );
         }
         catch( Exception ex ) {
-          LoggerUtils.errorLogger().error( ex );
+          LoggerUtils.error( ex );
         }
       }
     }
